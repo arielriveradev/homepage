@@ -1,0 +1,101 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+.site-header{
+    background-color: #1f4e79;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.site-header h1{
+    margin: 0;
+}
+
+.navigation{
+
+    background-color: #333333;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.navigation a{
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: block;
+}
+.navigation a:hover{
+    background-color: #555555;
+}
+.main-content{
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+.card-about{
+    background-color: white;
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.about-content{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+   
+}
+.about-content img{
+    width: 150px;
+    border-radius: 6px;
+}
+
+.location{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+.location img{
+    width: 150px;
+    height: 150px;
+    border: 1px solid #ccc;
+}
+
+.card-resources{
+    background-color: white;
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.card-resources ul{
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.card-resources a{
+    color: #1f4e79;
+    text-decoration: none;
+}
+ .card-resources a:hover{
+    text-decoration: underline;                         
+    }
+
+footer{
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    
+}
+footer p{
+    margin: 5px 0;
+}   
